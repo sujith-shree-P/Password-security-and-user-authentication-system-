@@ -73,11 +73,11 @@ Run on Linux:
 
 8. Team Members
 
-1. [Team Member 1 – Rithvarshan P G]
-2. [Team Member 2 – Bhavanthika E]
-3. [Team Member 3 – Krithi S]
+1. [Team Member 1 – Bhavanthika E]
+2. [Team Member 2 – Sujith Shree P]
+3. [Team Member 3 – Rithvarshan P G]
 4. [Team Member 4 – Sadhnashri R]
-5. [Team Member 5 - Sujith shree P]
+5. [Team Member 5 - Krithi S]
 
 9. Project Purpose
 
